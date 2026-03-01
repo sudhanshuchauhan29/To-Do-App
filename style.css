@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(136, 212, 187);
+}
+.container{
+    background-color: lightcyan;
+    padding: 15px;
+    width: 40%;
+    color: black;
+    display: block;
+    cursor: pointer;
+    border: 2px solid black;
+    margin: 100px auto;
+    align-self: center;
+    border-radius: 10px;
+    box-shadow: 5px 10px 20px black;
+}
+#item{
+    background-color: rgb(33, 32, 32);
+    border: 2px solid black;
+    color: white;
+    font-size: medium;
+    width: 85%;
+    cursor: default;
+    padding: 10px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+#addBtn{
+    width: 10%;
+    background-color: rgba(84, 139, 198, 0.523);
+     padding: 10px;
+    margin: auto;
+    transition: .5s;
+    border-radius: 10px;
+    border: 2px groove orange;
+}
+#addBtn:hover{
+    background-color: bisque;
+    font-size: 1.1rem;
+    
+}
+addBtn:active{
+    background-color: rgba(121, 160, 168, 0.486);
+}
+input::placeholder{
+    color: rgb(255, 255, 255);
+}
+li{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 2rem;
+}
+
+li button{
+    
+    background-color: rgba(255, 0, 0, 0.566);
+    font-size: 1.6rem;
+    border-radius: 45px;
+    border: 8px ridge rgb(5, 48, 67);
+    padding: 15px;
+    transition: .5s;
+}
+li button:hover{
+    background-color: rgba(162, 42, 9, 0.644);
+    font-size: 2.4rem;
+}
