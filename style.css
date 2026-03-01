@@ -57,15 +57,10 @@ li{
 }
 
 li button{
-    
-    background-color: rgba(255, 0, 0, 0.566);
+    background-color: rgba(255, 119, 0, 0.566);
     font-size: 1.6rem;
-    border-radius: 45px;
-    border: 8px ridge rgb(5, 48, 67);
-    padding: 15px;
+    border-radius: 16px;
+    border: 3px ridge rgb(5, 48, 67);
+    padding: 12px;
     transition: .5s;
-}
-li button:hover{
-    background-color: rgba(162, 42, 9, 0.644);
-    font-size: 2.4rem;
 }
